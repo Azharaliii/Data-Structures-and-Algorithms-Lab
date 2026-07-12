@@ -1,0 +1,23 @@
+class Task00B{
+		
+    public void IncreasingOrder(int index, arr){
+	
+	if(arr[index]==ch.length()){
+	Syetem.out.print(arr[index]+" ");
+	
+	IncreasingOrder(arr[index--]);
+	
+ 	
+}
+	}
+	
+	
+	
+
+
+	public static void main(String args[]){
+	Task00B t1 = Task00B();
+	char[] arr={'a','b','c','d'};
+	t1.IncreasingOrder(3,arr);
+		}
+	}

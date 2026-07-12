@@ -1,0 +1,27 @@
+Name : Azhar Ali Soomro
+CMS id : 023-24-0521
+
+
+ static Node trimByTime(Node head, int cutoff) {
+        
+        // WRITE YOUR CODE HERE
+        if(head==null){
+        System.out.print("E");    
+            return null;
+        }
+        
+       Node current=head;
+        
+        while(current!=null){
+            
+            if(current.next!=null){
+        
+                if(cutoff>current.next.time)
+                current.next=current.next.next;  
+                
+                
+                }
+            if(current.next.time<cutoff)
+            current=current.next;
+             
+        }
